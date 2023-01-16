@@ -1,5 +1,3 @@
-## Software Quality
-
 **Software quality** describes fundamental properties of the software’s source code.
 Whatever the approach to development may be, the final program must satisfy some fundamental properties. The following properties are among the most important:<sup>[[1]](#Quality_requirements)</sup>
 
