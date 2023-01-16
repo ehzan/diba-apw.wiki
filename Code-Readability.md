@@ -1,0 +1,14 @@
+In computer programming, ***readability*** refers to the ease with which a human reader can comprehend the purpose, control flow, and operation of source code. It affects the other aspects of [program quality](./Program%20Quality.md), most importantly maintainability.
+
+>**Fact:** programmers spend the majority of their time reading, trying to understand, reusing and modifying existing source code, rather than writing new source code.[^1]
+
+Many factors, having little or nothing to do with compiling and executing the code, contribute to readability. Some of these factors include:
+- Following a consistent programming style
+- Indent styles (whitespace)
+- Comments and self-documented codes
+- Decomposition
+- Naming convention
+
+A *naming convention* is a set of rules for choosing the names of identifiers that denote variables, types, classes, objects, functions, and other entities in source code and documentation. Different naming standards(e.g. [camleCase](https://en.wikipedia.org/wiki/Snake_case), PascalCase, [snake_case](https://en.wikipedia.org/wiki/Snake_case), [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation), etc.) could be used for different classes of identifiers.
+
+![camleCase](./camelCase.png)
