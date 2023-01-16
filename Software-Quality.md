@@ -22,3 +22,8 @@ Whatever the approach to development may be, the final program must satisfy some
 (نگهداشت‌پذیری، قابلیت نگهداری)
 
 Reusability, readability, and maintainability may not be directly apparent to the end user but they can significantly affect the fate of a program over the long term. Good practices during initial development make the difference in this regard.
+
+___
+<a id="Quality_requirements">1.</a> https://en.wikipedia.org/wiki/Computer_programming#Quality_requirements
+<br><a id="Computer_security">1.</a> https://en.wikipedia.org/wiki/Computer_security
+<br><a id="Reusability">1.</a> https://en.wikipedia.org/wiki/Reusability
