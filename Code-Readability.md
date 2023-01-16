@@ -9,9 +9,26 @@ Many factors, having little or nothing to do with compiling and executing the co
 - Decomposition
 - Naming convention
 
-### Naming Convention
-A **naming convention** is a set of rules for choosing the names of identifiers that denote variables, types, classes, objects, functions, and other entities in source code and documentation. Different naming practices(e.g. [camelCase](https://en.wikipedia.org/wiki/Camel_case), PascalCase, [snake_case](https://en.wikipedia.org/wiki/Snake_case), [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation), etc.) could be used for different classes of identifiers.
+#### Naming Convention<sup>[[2]](#Naming_convention)</sup>
+A **naming convention** is a set of rules for choosing the names of identifiers that denote variables, types, classes, objects, functions, etc. Different naming formats could be used for different classes of identifiers.
+
+Some of the most famous formats, are illustrated in the below table:
+
+Formatting | Name(s)
+-- | --
+threewordsidentifier | flatcase
+THREEWORDSIDENTIFIER | UPPERCASE, ALLCAPS
+threeWordsIdentifier | [camelCase](https://en.wikipedia.org/wiki/Camel_case), lowerCamelCase, medialCpitals
+ThreeWordsIdentifier | PascalCase, UpperCamelCase
+three_words_identifier | [snake_case](https://en.wikipedia.org/wiki/Snake_case), pothole_case
+THREE_WORDS_IDENTIFIER | SCREAMING SNAKE CASE, MACRO_CASE, CONSTANT_CASE
+Three_Words_Identifier | Pascal_Snake_Case, Title_Case
+three-words-identifier | kebab-case, dash-case, lisp-case
+tHreEwORdIDentIFIer | Alternating caps, Studly caps
+strThreeWordsIdentifier | [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
+
 ![camelCase.png](https://raw.githubusercontent.com/ehzan/diba-apw/main/assets/camelCase.png)
 
 ___
 <a id=Readability_of_source_code>1.</a> https://en.wikipedia.org/wiki/Computer_programming#Readability_of_source_code
+<a id=Naming_convention>2.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)
