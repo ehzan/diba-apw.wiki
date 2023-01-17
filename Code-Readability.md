@@ -9,7 +9,7 @@ Many factors, having little or nothing to do with compiling and executing the co
 - Decomposition
 - Naming convention
 
-#### Naming Conventions<sup>[[2]](#Naming_convention)</sup>
+### Naming Conventions<sup>[[2]](#Naming_convention)</sup>
 A **naming convention** is a set of rules for choosing the names of identifiers that denote variables, types, classes, objects, functions, etc. Different naming formats could be used for different classes of identifiers.
 
 Some of the most famous formats, are illustrated below:
@@ -30,8 +30,9 @@ strThreeWordsIdentifier | [Hungarian notation](https://en.wikipedia.org/wiki/Hun
 
 ![camelCase.png](https://raw.githubusercontent.com/ehzan/diba-apw/main/assets/camelCase.png)
 
-##### Java Naming Conventions
-In Java), naming conventions for identifiers have been established and suggested by various Java communities. A sample of naming conventions set by _Sun Microsystems_ are listed below:<sup>[[3]](#Naming_convention)</sup>
+#### Java Naming Conventions
+In Java, naming conventions for identifiers have been established and suggested by various Java communities. A sample of naming conventions set by *Sun Microsystems* are listed below:<sup>[[3]](#Java)</sup>
 ___
 <a id=Readability_of_source_code>1.</a> https://en.wikipedia.org/wiki/Computer_programming#Readability_of_source_code
 <br><a id=Naming_convention>2.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)
+<br><a id=Java>3.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)#Java
