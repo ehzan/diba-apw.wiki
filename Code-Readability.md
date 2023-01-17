@@ -9,25 +9,29 @@ Many factors, having little or nothing to do with compiling and executing the co
 - Decomposition
 - Naming convention
 
-#### Naming Convention<sup>[[2]](#Naming_convention)</sup>
+#### Naming Conventions<sup>[[2]](#Naming_convention)</sup>
 A **naming convention** is a set of rules for choosing the names of identifiers that denote variables, types, classes, objects, functions, etc. Different naming formats could be used for different classes of identifiers.
 
-Some of the most famous formats, are illustrated in the below table:
+Some of the most famous formats, are illustrated below:
 
-Formatting | Names
+Formatting | Name(s)
 -- | --
-threewordsidentifier | flatcase, lowercase
-threeWordsIdentifier | [camelCase](https://en.wikipedia.org/wiki/Camel_case), lowerCamelCase, medialCpitals
+threewordsidentifier | flatcase
+THREEWORDSIDENTIFIER | UPPERCASE
+threeWordsIdentifier | [camelCase](https://en.wikipedia.org/wiki/Camel_case), lowerCamelCase, medialCapitals
 ThreeWordsIdentifier | PascalCase, UpperCamelCase
 three_words_identifier | [snake_case](https://en.wikipedia.org/wiki/Snake_case), pothole_case
 THREE_WORDS_IDENTIFIER | [SCREAMING_SNAKE_CASE](https://en.wikipedia.org/wiki/SCREAMING_SNAKE_CASE), CONSTANT_CASE
 Three_Words_Identifier | Pascal_Snake_Case, Title_Case
 three-words-identifier | [kebab-case](https://en.wikipedia.org/wiki/Letter_case#Kebab_case), dash-case, lisp-case
 tHreEwORdIDentIFIer | [Alternating caps](https://en.wikipedia.org/wiki/Alternating_caps), Studly caps
+threeWordsIdentifierString | Type last
 strThreeWordsIdentifier | [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 
 ![camelCase.png](https://raw.githubusercontent.com/ehzan/diba-apw/main/assets/camelCase.png)
 
+##### Java Naming Conventions
+In Java), naming conventions for identifiers have been established and suggested by various Java communities. A sample of naming conventions set by _Sun Microsystems_ are listed below:<sup>[[3]](#Naming_convention)</sup>
 ___
 <a id=Readability_of_source_code>1.</a> https://en.wikipedia.org/wiki/Computer_programming#Readability_of_source_code
 <br><a id=Naming_convention>2.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)
