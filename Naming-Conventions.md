@@ -1,4 +1,4 @@
-## Readability of Code
+## Code Readability
 In computer programming, **readability** refers to the ease with which a human reader can comprehend the purpose, control flow, and operation of source code. It affects the other aspects of [software quality](./Software-Quality), most importantly maintainability.
 
 >**Fact:** programmers spend the majority of their time reading, trying to understand, reusing and modifying existing source code, rather than writing new source code.<sup>[[1]](#Readability_of_source_code)</sup>
@@ -52,5 +52,5 @@ ___
 <br><a id=Naming_convention>2.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)
 <br><a id=.NET>3.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)#.NET
 <br><a id=C#>4.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)#C#
-https://en.wikipedia.org/wiki/Naming_convention_(programming)#Python_and_Ruby
-<br><a id=Java>5.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)#Java
+<br><a id=Python_and_Ruby>5.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)#Python_and_Ruby
+<br><a id=Java>6.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)#Java
