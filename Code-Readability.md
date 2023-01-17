@@ -14,21 +14,20 @@ A **naming convention** is a set of rules for choosing the names of identifiers 
 
 Some of the most famous formats, are illustrated in the below table:
 
-Formatting | Name(s)
+Formatting | Names
 -- | --
-threewordsidentifier | flatcase
-THREEWORDSIDENTIFIER | UPPERCASE, ALLCAPS
+threewordsidentifier | flatcase, lowercase
 threeWordsIdentifier | [camelCase](https://en.wikipedia.org/wiki/Camel_case), lowerCamelCase, medialCpitals
 ThreeWordsIdentifier | PascalCase, UpperCamelCase
 three_words_identifier | [snake_case](https://en.wikipedia.org/wiki/Snake_case), pothole_case
-THREE_WORDS_IDENTIFIER | SCREAMING SNAKE CASE, MACRO_CASE, CONSTANT_CASE
+THREE_WORDS_IDENTIFIER | [SCREAMING_SNAKE_CASE](https://en.wikipedia.org/wiki/SCREAMING_SNAKE_CASE), CONSTANT_CASE
 Three_Words_Identifier | Pascal_Snake_Case, Title_Case
-three-words-identifier | kebab-case, dash-case, lisp-case
-tHreEwORdIDentIFIer | Alternating caps, Studly caps
+three-words-identifier | [kebab-case](https://en.wikipedia.org/wiki/Letter_case#Kebab_case), dash-case, lisp-case
+tHreEwORdIDentIFIer | [Alternating caps](https://en.wikipedia.org/wiki/Alternating_caps), Studly caps
 strThreeWordsIdentifier | [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 
 ![camelCase.png](https://raw.githubusercontent.com/ehzan/diba-apw/main/assets/camelCase.png)
 
 ___
 <a id=Readability_of_source_code>1.</a> https://en.wikipedia.org/wiki/Computer_programming#Readability_of_source_code
-<a id=Naming_convention>2.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)
+<br><a id=Naming_convention>2.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)
