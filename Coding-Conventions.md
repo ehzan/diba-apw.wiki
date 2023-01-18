@@ -7,7 +7,7 @@ Many factors, having little or nothing to do with compiling and executing the co
 
 ### Coding Conventions <sup>[[2]](#Coding_conventions)</sup>
 Coding conventions are a set of guidelines that are designed to help improve the **readability** of source code and make software **maintenance** easier.
-These conventions usually cover file organization, indentation, comments, declarations, statements, white space, naming conventions, [programming principles](https://en.wikipedia.org/wiki/Category:Programming_principles), architectural best practices, etc.
+These conventions usually cover file organization, indentation, comments, declarations, statements, white space, naming conventions, [coding best practices](https://en.wikipedia.org/wiki/Coding_best_practices), [programming principles](https://en.wikipedia.org/wiki/Category:Programming_principles), architectural best practices, etc.
 
 Code conventions are important to programmers for a number of reasons:
 
