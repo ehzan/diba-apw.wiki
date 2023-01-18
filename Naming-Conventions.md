@@ -1,7 +1,6 @@
-A **naming convention** is a set of rules for choosing the names of identifiers that denote variables, types, classes, objects, functions, etc. Different naming formats may be used for different classes of identifiers.<sup>[[1]](#Naming_convention)</sup>
+A **naming convention** is a set of rules for choosing the names of identifiers that denote variables, types, classes, objects, functions, etc. Different **naming formats** may be used for different classes of identifiers.<sup>[[1]](#Naming_convention)</sup>
 
-![camelCase.png](https://raw.githubusercontent.com/ehzan/diba-apw/main/assets/camelCase.png)
-
+### Naming Formats
 Some of the most famous formats, are illustrated below:
 Formatting | Name(s)
 -- | --
@@ -17,14 +16,16 @@ tHreEwORdIDentIFIer | [Alternating caps](https://en.wikipedia.org/wiki/Alternati
 threeWordsIdentifierString | Type last
 strThreeWordsIdentifier | [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 
-### Microsoft .NET naming convention<sup>[[3]](#.NET)</sup><sup>[[4]](#C#)</sup>
+![camelCase.png](https://raw.githubusercontent.com/ehzan/diba-apw/main/assets/camelCase.png)
+
+### Microsoft .NET naming convention<sup>[[2]](#.NET)</sup><sup>[[3]](#C#)</sup>
 *Microsoft .NET* recommends **PascalCase** for most identifiers expect private field, local variable, and parameter names. **camelCase** is recommended for local variables and parameters. Private fields (which are neither const nor static), are given names using **camelCase preceded by an underscore**; e.g. _totalCount.
 
 A special exception to PascalCase is made for two-letter acronyms that begin an identifier; in these cases, both letters are capitalized (e.g. IOStream). This is not the case for longer acronyms (e.g. XmlStream). The names given to interfaces would be PascalCase preceded by the capital letter I, as in IEnumerable.
 
 Microsoft further recommends that no type prefix hints (Hungarian notation) are used. Instead of using Hungarian notation, it is recommended to end the name with the base class' name; LoginButton instead of btnLogin.
 
-### Python naming convention<sup>[[5]](#Python_and_Ruby)</sup>
+### Python naming convention<sup>[[4]](#Python_and_Ruby)</sup>
 Python recommends **PascalCase** for class names, **MACRO_CASE** for constants, and **snake_case** for other names.
 
 If a name is intended to be private, it is prefixed by one or two underscores. Names can also be suffixed with an underscore to prevent conflict with Python keywords. Two or more leading underscores and no more than one trailing underscore is used for class attributes that one does not want subclasses to use. Prefixing and suffixing with double underscores - the so-called *dunder* (double under) methods in Python - are reserved for *magic names* which fulfill special behaviour in Python objects.
