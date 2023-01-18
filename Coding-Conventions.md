@@ -17,14 +17,10 @@ According to *Sun Microsystems*<sup>[[3]](#codeconventions-introduction)</sup> c
 
 ### Code Refactoring <sup>[[4]](#Refactoring)</sup>
 Refactoring refers to a software maintenance activity where source code is modified to improve readability or improve its structure without changing its external behavior. 
+Any change in the design, structure, and/or implementation of the software (its [non-functional](https://en.wikipedia.org/wiki/Non-functional_requirement) attributes), while preserving its [functional](https://en.wikipedia.org/wiki/Functional_requirement) attributes can be considered refactoring.
 
-Common refactoring activities are changing variable names, renaming methods, moving methods or whole classes and breaking large methods or functions into smaller ones.
+Common refactoring activities are changing identifier names, breaking large methods or functions into smaller ones -changing the [factoring](https://en.wikipedia.org/wiki/Decomposition_(computer_science))-, and modifying methods or whole classes.
 
-In computer programming and software design, code refactoring is the process of restructuring existing computer code —changing the [factoring](https://en.wikipedia.org/wiki/Decomposition_(computer_science))— without changing its  external behavior.
-
-Refactoring is intended to improve the design, structure, and/or implementation of the software (its [non-functional](https://en.wikipedia.org/wiki/Non-functional_requirement) attributes), while preserving its [functional](https://en.wikipedia.org/wiki/Functional_requirement) attributes.
-
-Potential advantages of refactoring may include improved code readability and reduced complexity; these can improve the source code's maintainability and create a simpler, cleaner, or more expressive internal architecture or object model to improve extensibility. Another potential goal for refactoring is improved performance.
 
 > Any fool can write code that a computer can understand. Good programmers write code that humans can understand. 
 <br> — Kent Beck
