@@ -1,4 +1,7 @@
-A **naming convention** is a set of rules for choosing the names of identifiers that denote variables, types, classes, objects, functions, etc. Different **naming formats** may be used for different classes of identifiers.<sup>[[1]](#Naming_convention)</sup>
+A **naming convention** is a set of rules for choosing the names of identifiers that denote variables, types, classes, objects, functions, etc. 
+Naming conventions make programs more understandable by making them easier to read. They can also give information about the function of the identifier-for example, whether it's a constant, package, or class-which can be helpful in understanding the code.
+
+Different **naming formats** may be used for different classes of identifiers.<sup>[[1]](#Naming_convention)</sup>
 
 ### Naming Formats
 Some of the most famous formats, are illustrated below:
@@ -31,7 +34,7 @@ Python recommends **PascalCase** for class names, **MACRO_CASE** for constants, 
 If a name is intended to be private, it is prefixed by one or two underscores. Names can also be suffixed with an underscore to prevent conflict with Python keywords. Two or more leading underscores and no more than one trailing underscore is used for class attributes that one does not want subclasses to use. Prefixing and suffixing with double underscores - the so-called *dunder* (double under) methods in Python - are reserved for *magic names* which fulfill special behaviour in Python objects.
 
 ### Sun Microsystems naming convention for Java<sup>[[5]](#Java)</sup>
-A sample of naming conventions set by *Sun Microsystems* for the Java programming language are listed below:
+A naming convention set by *Sun Microsystems* for the Java programming language, recommends
 
 ___
 <br><a id=Naming_convention>1.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)
