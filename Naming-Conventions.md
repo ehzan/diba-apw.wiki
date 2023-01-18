@@ -1,7 +1,8 @@
 A **naming convention** is a set of rules for choosing the names of identifiers that denote variables, types, classes, objects, functions, etc. Different naming formats may be used for different classes of identifiers.<sup>[[1]](#Naming_convention)</sup>
 
-Some of the most famous formats, are illustrated below:
+![camelCase.png](https://raw.githubusercontent.com/ehzan/diba-apw/main/assets/camelCase.png)
 
+Some of the most famous formats, are illustrated below:
 Formatting | Name(s)
 -- | --
 threewordsidentifier | flatcase
@@ -15,8 +16,6 @@ three-words-identifier | [kebab-case](https://en.wikipedia.org/wiki/Letter_case#
 tHreEwORdIDentIFIer | [Alternating caps](https://en.wikipedia.org/wiki/Alternating_caps), Studly caps
 threeWordsIdentifierString | Type last
 strThreeWordsIdentifier | [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
-
-![camelCase.png](https://raw.githubusercontent.com/ehzan/diba-apw/main/assets/camelCase.png)
 
 ### Microsoft .NET naming convention<sup>[[3]](#.NET)</sup><sup>[[4]](#C#)</sup>
 *Microsoft .NET* recommends **PascalCase** for most identifiers expect private field, local variable, and parameter names. **camelCase** is recommended for local variables and parameters. Private fields (which are neither const nor static), are given names using **camelCase preceded by an underscore**; e.g. _totalCount.
@@ -32,7 +31,6 @@ If a name is intended to be private, it is prefixed by one or two underscores. N
 
 ### Sun Microsystems naming convention for Java<sup>[[5]](#Java)</sup>
 A sample of naming conventions set by *Sun Microsystems* for the Java programming language are listed below:
-
 
 ___
 <br><a id=Naming_convention>1.</a> https://en.wikipedia.org/wiki/Naming_convention_(programming)
