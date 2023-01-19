@@ -6,7 +6,12 @@ In computer programming, **readability** refers to the ease with which a human r
 ### Coding Conventions <sup>[[2]](#Coding_conventions)</sup>
 Coding conventions are a set of guidelines that are designed to help improve **code readability** and make software **maintenance** easier. Common coding conventions usually cover the following areas:
 - [Comment](https://en.wikipedia.org/wiki/Comment_(computer_programming)) conventions
+<!--
+Documentation (doc comments) and implementation comments. The former one addresses the why question, and the latter one addresses the how question.
+Too many comments is a bad smell. One should refactor their code to be self-documenting, instead of using many comments.
+-->
 - [Indentation style](https://en.wikipedia.org/wiki/Indent_style) and [whitespace](https://en.wikipedia.org/wiki/Whitespace_character) conventions
+<!-- These conventions are applied in most modern IDEs. -->
 - Line length and line-breaking conventions
 - [Naming conventions](./Naming-Conventions)
 - [programming best practices](https://en.wikipedia.org/wiki/Best_Coding_Practices)
