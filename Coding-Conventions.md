@@ -7,13 +7,13 @@ In computer programming, **readability** refers to the ease with which a human r
 Coding conventions are a set of guidelines that are designed to help improve **code readability** and make software **maintenance** easier. Common coding conventions usually cover the following areas:
 - [Comment](https://en.wikipedia.org/wiki/Comment_(computer_programming)) conventions
 - [Indentation style](https://en.wikipedia.org/wiki/Indent_style) and [whitespace](https://en.wikipedia.org/wiki/Whitespace_character) conventions
-- [Line length](https://en.wikipedia.org/wiki/Characters_per_line) and line-breaking conventions
-- **[Naming](./Naming-Conventions) conventions**
-- [Programming practices](https://en.wikipedia.org/wiki/Best_Coding_Practices)
+- Line length and line-breaking conventions
+- [Naming conventions](./Naming-Conventions)
+- [programming best practices](https://en.wikipedia.org/wiki/Best_Coding_Practices)
 - [Programming principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
 - [Programming style](https://en.wikipedia.org/wiki/Programming_style) conventions
 <!--These conventions usually cover file organization, indentation, white space, naming conventions, declarations, statements, decomposition, comments, coding best practices, programming principles, architectural best practices, etc.-->
-Some good practices are [**C# Coding Conventions**](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions), [**PEP (Python Enhancement Proposals)**](https://peps.python.org/pep-0008/), and [**Sun Microsystems' Code Conventions for Java**](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html).
+Some good samples are [**C# Coding Conventions**](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions), [**PEP (Python Enhancement Proposals)**](https://peps.python.org/pep-0008/), and [**Sun Microsystems' Code Conventions for Java**](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html).
 
 Coding conventions are only applicable to the human maintainers and peer reviewers. They are not enforced by compilers. Conventions may be formalized in a documented set of rules that an entire team or company follows, or may be as informal as the habitual coding practices of an individual.
 
