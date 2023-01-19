@@ -5,19 +5,24 @@ In computer programming, **readability** refers to the ease with which a human r
 
 ### Coding Conventions <sup>[[2]](#Coding_conventions)</sup>
 Coding conventions are a set of guidelines that are designed to help improve **code readability** and make software **maintenance** easier. Common coding conventions usually cover the following areas:
-- [Comment](https://en.wikipedia.org/wiki/Comment_(computer_programming)) conventions
-<!--
+- [Comment](https://en.wikipedia.org/wiki/Comment_(computer_programming)) conventions <!--
+two kinds of comments: implementation comments and documentation comments
 Documentation (doc comments) and implementation comments. The former one addresses the why question, and the latter one addresses the how question.
+Doc comments can be extracted to HTML files using the javadoc tool.
 Too many comments is a bad smell. One should refactor their code to be self-documenting, instead of using many comments.
 -->
-- [Indentation style](https://en.wikipedia.org/wiki/Indent_style) and [whitespace](https://en.wikipedia.org/wiki/Whitespace_character) conventions
-<!-- These conventions are applied in most modern IDEs. -->
+- [Indentation style](https://en.wikipedia.org/wiki/Indent_style) and [whitespace](https://en.wikipedia.org/wiki/Whitespace_character) conventions <!-- These conventions are applied in most modern IDEs. -->
 - Line length and line-breaking conventions
 - [Naming conventions](./Naming-Conventions)
 - [programming best practices](https://en.wikipedia.org/wiki/Best_Coding_Practices)
 - [Programming principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
-- [Programming style](https://en.wikipedia.org/wiki/Programming_style) conventions
-<!--These conventions usually cover file organization, indentation, white space, naming conventions, declarations, statements, decomposition, comments, coding best practices, programming principles, architectural best practices, etc.-->
+- [Programming style](https://en.wikipedia.org/wiki/Programming_style) conventions <!--
+adopting the left-hand comparison style 
+The use of logical control structures for looping adds to good programming style as well, for each element in a range
+In programming languages that allow curly brackets, it has become common for style documents to require that even where optional, curly brackets be used with all [control flow](https://en.wikipedia.org/wiki/control_flow) constructs.
+Hard coding - often called 'magic numbers' - produces code that is difficult to maintain. The code loses the understanding of what the numbers represent and where they occur. The hard coding should be replaced by enumerated values or by #defines ( soft coding )
+Where items in a list are placed on separate lines (a vertical list), it is sometimes considered good practice to add the item-separator after the final item, as well as between each item – most often this is a comma, so it is also known as using trailing commas-->
+
 Some good samples are [**C# Coding Conventions**](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions), [**PEP (Python Enhancement Proposals)**](https://peps.python.org/pep-0008/), and [**Sun Microsystems' Code Conventions for Java**](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html).
 
 Coding conventions are only applicable to the human maintainers and peer reviewers. They are not enforced by compilers. Conventions may be formalized in a documented set of rules that an entire team or company follows, or may be as informal as the habitual coding practices of an individual.
