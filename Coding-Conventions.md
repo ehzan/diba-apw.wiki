@@ -18,13 +18,14 @@ Modern IDEs usually provide tools to automatically format code to apply these co
 - [programming best practices](https://en.wikipedia.org/wiki/Best_Coding_Practices)
 - [Programming principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
 - [Programming style](https://en.wikipedia.org/wiki/Programming_style) conventions <!--
-Programming style conventions and code conventions are sometimes used instead of each other. But programming style refer to specific conventions, which are about using instructions. These are some examples:
-Adopting the right-hand comparison style 
-Using for-each loop construction, when working with all elements of a range.
-Using curly brackets with all control flow constructions, even where it's optional.
-Replacing hard coding -often called 'magic numbers'- by soft coding.
-Using trailing commas where items in a list are placed on separate lines (a vertical list).
+Programming style conventions and code conventions are sometimes used interchangeably. But programming style refers to specific conventions, which are about using instructions. These are some examples:
+- Adopting the right-hand comparison style
+- Using for-each loop construction when working with all elements of a range
+- Using curly brackets with all control flow constructions, even when it's optional
+- Replacing hard-coded values, often called 'magic numbers', with enumerated values (soft coding)
+- Using trailing commas where items in a list are placed on separate lines (a vertical list)
 -->
+
 Some good samples are [**C# Coding Conventions**](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions), [**PEP (Python Enhancement Proposals)**](https://peps.python.org/pep-0008/), and [**Sun Microsystems' Code Conventions for Java**](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html).
 
 Coding conventions are only applicable to the human maintainers and peer reviewers. They are not enforced by compilers. Conventions may be formalized in a documented set of rules that an entire team or company follows, or may be as informal as the habitual coding practices of an individual.
