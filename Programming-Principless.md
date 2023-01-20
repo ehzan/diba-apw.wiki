@@ -1,4 +1,4 @@
-To write high-quality, maintainable, and efficient, programmers must consider a variety of **programming principles**. In this page, we will discuss several such principles that can help developers write better programs.
+To write high-quality, maintainable, and efficient code, programmers must consider a variety of **programming principles** or **programming rules of thumb**. In this page, we will discuss several such principles that can help developers write better programs.
 
 ### KISS Principle
 The "*Keep It Simple, Stupid*" (KISS) principle
