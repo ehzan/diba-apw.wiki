@@ -2,7 +2,8 @@ To write high-quality, maintainable, and efficient code, programmers must consid
 
 
 ### Cohesion Principle
-Prefer cohesion over coupling
+[Cohesion](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) refers to the degree to which the elements inside a module belong together, usually contrasted with [coupling](https://en.wikipedia.org/wiki/Coupling_(computer_programming)), which is the degree of interdependence between software modules. Modules with *high cohesion* and *loose coupling* tend to be preferable in computer programming. Prefer cohesion over coupling!
+![Cohesion vs. Coupling](./assets/cohesion-vs-coupling.png)
 
 ### KISS Principle
 The "*Keep It Simple, Stupid*" (KISS) principle
