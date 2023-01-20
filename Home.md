@@ -1,6 +1,6 @@
 ## How to write good programs?
 
-As a programmer progresses on their journey to become a *senior developer*, they will come to realize that writing ***working programs*** is not enough. A competent programmer should develop ***good programs*** that are not only reliable and efficient, but also easy to understand, debug, and modify.
+As a programmer progresses on their journey to become a *senior developer*, they will come to realize that writing **working programs** is not enough. A competent programmer should develop **good programs** that are not only reliable and efficient, but also easy to understand, debug, and modify.
 
 Good programming is a broad and multifaceted concept that encompasses a wide range of best practices, principles, and conventions for writing efficient, maintainable, and reliable code. This often includes the use of comments, proper naming conventions, and consistent indentation and styles.
 
