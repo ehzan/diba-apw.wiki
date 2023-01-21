@@ -17,7 +17,7 @@ Modern IDEs usually provide tools to automatically format code to apply these co
 - [Naming conventions](./Naming-Conventions)
 - [programming best practices](https://en.wikipedia.org/wiki/Best_Coding_Practices)
 - [Programming principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
-- [Programming style](https://en.wikipedia.org/wiki/Programming_style) conventions <!--
+- [Programming style](https://en.wikipedia.org/wiki/Programming_style) conventions <!-- 
 Programming style conventions and code conventions are sometimes used interchangeably. But programming style refers to specific conventions, which are about using instructions. These are some examples:
 - Adopting the right-hand comparison style
 - Using for-each loop construction when working with all elements of a range
