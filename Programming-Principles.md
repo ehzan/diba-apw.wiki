@@ -1,5 +1,15 @@
 To write high-quality, maintainable, and efficient code, programmers must consider a variety of **programming principles** or **programming rules of thumb**. In this page, we will discuss several such principles that can help developers write better programs.
 
+### Fail-Fast Principle <sup>[[*]](#Fail-fast)</sup>
+A *fail-fast* system is one which immediately reports any condition that indicates a failure, rather than attempting to continue a possibly flawed process.
+
+Fail-fast code decreases internal [software entropy](https://en.wikipedia.org/wiki/Software_entropy), and reduces debugging effort, because it makes it easier to pinpoint the cause of a failure, since the system reports the failure as close as possible to the time it occurs.
+
+- A fail-fast **function** checks input parameters in the [precondition](https://en.wikipedia.org/wiki/Precondition), and throws a runtime exception if some abnormal condition is found.
+- A fail-fast **object** initializes the internal state of the object in the constructor, and launches an exception if something is wrong, rather than allowing partially initialized objects that will fail later, due to a wrong *setter*.
+- In **client-server** architectures, fail-fast will check the client request just upon arrival, before processing or redirecting it, and return an error if the request fails.
+- In **software engineering**, the principle of fail-fast is closely associated with [Agile methodologies](https://en.wikipedia.org/wiki/Agile_software_development). In that concept, failing-fast means having a process of starting work on a project, immediately gathering feedback, and then determining whether to continue working on that task or take a different approach.
+
 ### DRY Principle <sup>[[*]](#DRY)</sup>
 The "*don't Repeat Yourself*" (DRY) principle emphasizes the importance of avoiding duplications, by replacing them with loop constructions or [abstractions](https://en.wikipedia.org/wiki/Abstraction_(computer_science)) (methods, objects, ...), or using [data normalization](https://en.wikipedia.org/wiki/Data_normalization) to avoid [redundancy](https://en.wikipedia.org/wiki/Data_redundancy).
 Due to the DRY principle, every piece of knowledge must have a single, unambiguous, authoritative representation within a system.
@@ -32,6 +42,7 @@ ___
 <br><a id=Cohesion>1.</a> https://en.wikipedia.org/wiki/Cohesion_(computer_science)
 <br><a id=CQS>1.</a> https://en.wikipedia.org/wiki/Command%E2%80%93query_separatio
 <br><a id=Composition_over_inheritance>1.</a> https://en.wikipedia.org/wiki/Composition_over_inheritance
+<br><a id=Fail-fast>1.</a> https://en.wikipedia.org/wiki/Fail-fast
 
 https://en.wikipedia.org/wiki/Category:Programming_principles
 
