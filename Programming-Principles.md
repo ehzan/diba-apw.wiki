@@ -17,12 +17,15 @@ Fail-fast code decreases internal [software entropy](https://en.wikipedia.org/wi
 - In **software engineering**, the principle of fail-fast is closely associated with [Agile methodologies](https://en.wikipedia.org/wiki/Agile_software_development). In that concept, failing-fast means having a process of starting work on a project, immediately gathering feedback, and then determining whether to continue working on that task or take a different approach.
 
 ### DRY Principle <sup>[[*]](#DRY)</sup>
-The "*don't Repeat Yourself*" (DRY) principle emphasizes the importance of avoiding duplications, by replacing them with loop constructions or [abstractions](https://en.wikipedia.org/wiki/Abstraction_(computer_science)) (methods, objects, ...), or using [data normalization](https://en.wikipedia.org/wiki/Data_normalization) to avoid [redundancy](https://en.wikipedia.org/wiki/Data_redundancy).
+The "*don't repeat yourself*" (DRY) principle emphasizes the importance of avoiding duplications, by replacing them with loop constructions or [abstractions](https://en.wikipedia.org/wiki/Abstraction_(computer_science)) (methods, objects, ...), or using [data normalization](https://en.wikipedia.org/wiki/Data_normalization) to avoid [redundancy](https://en.wikipedia.org/wiki/Data_redundancy).
 Due to the DRY principle, every piece of knowledge must have a single, unambiguous, authoritative representation within a system.
 
-The opposing view to DRY is called **WET** ("*write everything twice*" or "*write every time*").. WET solutions are applied when the DRY approach conflicts with other principles.
+The opposing view to DRY is called **WET** ("*write everything twice*" or "*write every time*"). WET solutions are applied when the DRY approach conflicts with other principles.
 
 ![DRY.png](../raw/main/assets/dry.png)
+
+### AHA Principle <sup>[[*]](#AHA)</sup>
+Another approach to abstractions is the (AHA) principle, which stands for "*avoid hasty abstractions*", and is based on the idea that duplication is far cheaper than the wrong abstraction. AHA programming suggests that rather than starting with an abstraction or abstracting after a specific number of duplicates, abstraction should be done when it is needed, i.e., when the duplication itself has become a barrier, and the functionality of the abstraction is known.
 
 ### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
 The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
@@ -42,13 +45,14 @@ The "*Keep It Simple, Stupid*" (KISS) principle states that most systems work be
 ![kiss.jpg](../raw/main/assets/kiss.jpg)
 
 ___
-<br><a id=DRY>1.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
-<br><a id=Cohesion>1.</a> https://en.wikipedia.org/wiki/Cohesion_(computer_science)
-<br><a id=CQS>1.</a> https://en.wikipedia.org/wiki/Command%E2%80%93query_separatio
-<br><a id=Composition_over_inheritance>1.</a> https://en.wikipedia.org/wiki/Composition_over_inheritance
-<br><a id=Fail-fast>1.</a> https://en.wikipedia.org/wiki/Fail-fast
-<br><a id=Gall>1.</a> https://en.wikipedia.org/wiki/John_Gall_(author)#Gall's_law
-<br><a id=KISS_principle>1.</a> https://en.wikipedia.org/wiki/KISS_principle
+<br><a id=DRY>dry.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
+<br><a id=Cohesion>coc.</a> https://en.wikipedia.org/wiki/Cohesion_(computer_science)
+<br><a id=CQS>cqs.</a> https://en.wikipedia.org/wiki/Command%E2%80%93query_separatio
+<br><a id=COI>coi.</a> https://en.wikipedia.org/wiki/Composition_over_inheritance
+<br><a id=Fail-fast>ff.</a> https://en.wikipedia.org/wiki/Fail-fast
+<br><a id=Gall>gall.</a> https://en.wikipedia.org/wiki/John_Gall_(author)#Gall's_law
+<br><a id=KISS>kiss.</a> https://en.wikipedia.org/wiki/KISS_principle
+<br><a id=AHA>aha.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself#AHA
 
 https://en.wikipedia.org/wiki/Category:Programming_principles
 
