@@ -9,16 +9,19 @@ The opposing view to DRY is called **WET** ("*write everything twice*" or "*writ
 ![DRY.png](../raw/main/assets/dry.png)
 
 ### AHA Principle <sup>[[*]](#AHA)</sup>
-Another approach to abstractions is the (AHA) principle, which stands for "*avoid hasty abstractions*", and is based on the idea that duplication is far cheaper than the wrong abstraction. AHA programming suggests that rather than starting with an abstraction or abstracting after a specific number of duplicates, abstraction should be done when it is needed, i.e., when the duplication itself has become a barrier, and the functionality of the abstraction is known.
+Another approach to abstractions is the AHA principle, which stands for "*avoid hasty abstractions*", and is based on the idea that duplication is far cheaper than the wrong abstraction. AHA programming suggests that rather than starting with an abstraction or abstracting after a specific number of duplicates, abstraction should be done when it is needed, i.e., when the duplication itself has become a barrier, and the functionality of the abstraction is known.
 
+### Rule of three <sup>[[*]](#Ro3)</sup>
+The "*rule of three*" (three strikes and you refactor) is a principle for deciding when similar pieces of code should be refactored. It states that two instances of similar code do not require refactoring, but when similar code is used three times, it should be extracted into a distinct procedure.
 
-### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
-The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
 
 ### KISS Principle <sup>[[*]](#KISS_principle)</sup>
 The "*Keep It Simple, Stupid*" (KISS) principle states that most systems work best if they are kept simple. Therefore, **simplicity** should be a key goal in design, and unnecessary complexity should be avoided.
 
 ![kiss.jpg](../raw/main/assets/kiss.jpg)
+
+### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
+The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
 
 ### Gall's law <sup>[[*]](#Gall)</sup>
 "*Gall's law*" is a rule of thumb for [systems design](https://en.wikipedia.org/wiki/Systems_design), from the book "[*Systemantics: How Systems Really Work and Especially How They Fail*](https://en.wikipedia.org/wiki/Systemantics)" by John Gall. It states:
@@ -48,13 +51,15 @@ The "*composition over inheritance*" principle in [object-oriented programming](
 
 ___
 <br><a id=DRY>dry.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
+<br><a id=AHA>aha.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself#AHA
+<br><a id=Ro3>ro3.</a> https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming)
+
 <br><a id=Cohesion>coc.</a> https://en.wikipedia.org/wiki/Cohesion_(computer_science)
 <br><a id=CQS>cqs.</a> https://en.wikipedia.org/wiki/Command%E2%80%93query_separatio
 <br><a id=COI>coi.</a> https://en.wikipedia.org/wiki/Composition_over_inheritance
-<br><a id=Fail-fast>ff.</a> https://en.wikipedia.org/wiki/Fail-fast
+<br><a id=Fail-Fast>ff.</a> https://en.wikipedia.org/wiki/Fail-fast
 <br><a id=Gall>gall.</a> https://en.wikipedia.org/wiki/John_Gall_(author)#Gall's_law
 <br><a id=KISS>kiss.</a> https://en.wikipedia.org/wiki/KISS_principle
-<br><a id=AHA>aha.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself#AHA
 
 https://en.wikipedia.org/wiki/Category:Programming_principles
 
