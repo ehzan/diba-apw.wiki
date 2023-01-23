@@ -22,7 +22,7 @@ Due to the DRY principle, every piece of knowledge must have a single, unambiguo
 
 The opposing view to DRY is called **WET** ("*write everything twice*" or "*write every time*").. WET solutions are applied when the DRY approach conflicts with other principles.
 
-![DRY.png](../../raw/main/assets/dry.png)
+![DRY.png](../raw/main/assets/dry.png)
 
 ### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
 The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
