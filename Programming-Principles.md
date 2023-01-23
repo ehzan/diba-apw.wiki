@@ -4,7 +4,7 @@ To write high-quality, maintainable, and efficient code, programmers must consid
 "*Gall's law*" is a rule of thumb for [systems design](https://en.wikipedia.org/wiki/Systems_design), from the book "[*Systemantics: How Systems Really Work and Especially How They Fail*](https://en.wikipedia.org/wiki/Systemantics)" by John Gall. It states:
 <br>A complex system that works, is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works, and cannot be patched up to make it work. You have to start over with a working simple system.
 
-![Systematics.jpg](https://github.com/ehzan/diba-apw/raw/main/assets/systematics.jpg)
+![Systematics.jpg](../raw/main/assets/systematics.jpg)
 
 ### Fail-Fast Principle <sup>[[*]](#Fail-fast)</sup>
 A *fail-fast* system is one which immediately reports any condition that indicates a failure, rather than attempting to continue a possibly flawed process.
@@ -30,7 +30,7 @@ The "*command-query separation*" (CQS) principle states that every method should
 ### Cohesion Over Coupling Principle <sup>[[*]](#Cohesion)</sup>
 [Cohesion](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) refers to the degree to which the elements inside a module belong together, usually contrasted with [coupling](https://en.wikipedia.org/wiki/Coupling_(computer_programming)), which is the degree of interdependence between software modules. Modules with **high cohesion** and **loose coupling** tend to be preferable in computer programming. Prefer cohesion over coupling!
 
-![cohesion-vs-coupling.png](../../raw/main/assets/cohesion-vs-coupling.png)
+![cohesion-vs-coupling.png](../raw/main/assets/cohesion-vs-coupling.png)
 
 ### Composition Over Inheritance Principle <sup>[[*]](#Composition_over_inheritance)</sup>
 The "*composition over inheritance*" principle in [object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming) is the principle that classes should achieve **code reuse** through their [composition](https://en.wikipedia.org/wiki/Object_composition) (by containing instances of other classes that implement the desired functionality) rather than [inheritance](https://en.wikipedia.org/wiki/Inheritance_(computer_science)) from a base or parent class.
@@ -39,7 +39,7 @@ The "*composition over inheritance*" principle in [object-oriented programming](
 ### KISS Principle <sup>[[*]](#KISS_principle)</sup>
 The "*Keep It Simple, Stupid*" (KISS) principle states that most systems work best if they are kept simple. Therefore, **simplicity** should be a key goal in design, and unnecessary complexity should be avoided.
 
-![kiss.jpg](../../raw/main/assets/kiss.jpg)
+![kiss.jpg](../raw/main/assets/kiss.jpg)
 
 ___
 <br><a id=DRY>1.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
