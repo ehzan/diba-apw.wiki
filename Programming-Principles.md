@@ -4,7 +4,7 @@ To write high-quality, maintainable, and efficient code, programmers must consid
 "*Gall's law*" is a rule of thumb for [systems design](https://en.wikipedia.org/wiki/Systems_design), from the book "[*Systemantics: How Systems Really Work and Especially How They Fail*](https://en.wikipedia.org/wiki/Systemantics)" by John Gall. It states:
 <br>A complex system that works, is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works, and cannot be patched up to make it work. You have to start over with a working simple system.
 
-![Systematics.jpg](../../raw/main/assets/systematics.jpg)
+![Systematics.jpg](https://github.com/ehzan/diba-apw/raw/main/assets/systematics.jpg)
 
 ### Fail-Fast Principle <sup>[[*]](#Fail-fast)</sup>
 A *fail-fast* system is one which immediately reports any condition that indicates a failure, rather than attempting to continue a possibly flawed process.
