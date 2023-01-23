@@ -1,5 +1,11 @@
 To write high-quality, maintainable, and efficient code, programmers must consider a variety of **programming principles** or **programming rules of thumb**. In this page, we will discuss several such principles that can help developers write better programs.
 
+### Gall's law <sup>[[*]](#Gall)</sup>
+"*Gall's law*" is a rule of thumb for [systems design](https://en.wikipedia.org/wiki/Systems_design), from the book "[*Systemantics: How Systems Really Work and Especially How They Fail*](https://en.wikipedia.org/wiki/Systemantics)" by John Gall. It states:
+<br>A complex system that works, is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works, and cannot be patched up to make it work. You have to start over with a working simple system.
+
+![Systematics.jpg](../../raw/main/assets/systematics.jpg)
+
 ### Fail-Fast Principle <sup>[[*]](#Fail-fast)</sup>
 A *fail-fast* system is one which immediately reports any condition that indicates a failure, rather than attempting to continue a possibly flawed process.
 
@@ -16,7 +22,7 @@ Due to the DRY principle, every piece of knowledge must have a single, unambiguo
 
 The opposing view to DRY is called **WET** ("*write everything twice*" or "*write every time*").. WET solutions are applied when the DRY approach conflicts with other principles.
 
-![DRY.png](https://raw.githubusercontent.com/ehzan/diba-apw/main/assets/dry.png)
+![DRY.png](../../raw/main/assets/dry.png)
 
 ### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
 The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
@@ -26,7 +32,7 @@ The "*command-query separation*" (CQS) principle states that every method should
 ### Cohesion Over Coupling Principle <sup>[[*]](#Cohesion)</sup>
 [Cohesion](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) refers to the degree to which the elements inside a module belong together, usually contrasted with [coupling](https://en.wikipedia.org/wiki/Coupling_(computer_programming)), which is the degree of interdependence between software modules. Modules with **high cohesion** and **loose coupling** tend to be preferable in computer programming. Prefer cohesion over coupling!
 
-![cohesion-vs-coupling.png](https://raw.githubusercontent.com/ehzan/diba-apw/main/assets/cohesion-vs-coupling.png)
+![cohesion-vs-coupling.png](../../raw/main/assets/cohesion-vs-coupling.png)
 
 ### Composition Over Inheritance Principle <sup>[[*]](#Composition_over_inheritance)</sup>
 The "*composition over inheritance*" principle in [object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming) is the principle that classes should achieve **code reuse** through their [composition](https://en.wikipedia.org/wiki/Object_composition) (by containing instances of other classes that implement the desired functionality) rather than [inheritance](https://en.wikipedia.org/wiki/Inheritance_(computer_science)) from a base or parent class.
@@ -43,6 +49,7 @@ ___
 <br><a id=CQS>1.</a> https://en.wikipedia.org/wiki/Command%E2%80%93query_separatio
 <br><a id=Composition_over_inheritance>1.</a> https://en.wikipedia.org/wiki/Composition_over_inheritance
 <br><a id=Fail-fast>1.</a> https://en.wikipedia.org/wiki/Fail-fast
+<br><a id=Gall>1.</a> https://en.wikipedia.org/wiki/John_Gall_(author)#Gall's_law
 
 https://en.wikipedia.org/wiki/Category:Programming_principles
 
