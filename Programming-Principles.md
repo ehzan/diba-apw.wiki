@@ -27,8 +27,6 @@ The opposing view to DRY is called **WET** ("*write everything twice*" or "*writ
 ### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
 The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
 
-![DRY.png](https://raw.githubusercontent.com/ehzan/diba-apw/main/assets/wet-dry.png)
-
 ### Cohesion Over Coupling Principle <sup>[[*]](#Cohesion)</sup>
 [Cohesion](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) refers to the degree to which the elements inside a module belong together, usually contrasted with [coupling](https://en.wikipedia.org/wiki/Coupling_(computer_programming)), which is the degree of interdependence between software modules. Modules with **high cohesion** and **loose coupling** tend to be preferable in computer programming. Prefer cohesion over coupling!
 
