@@ -36,10 +36,10 @@ The "*command-query separation*" (CQS) principle states that every method should
 The "*composition over inheritance*" principle in [object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming) is the principle that classes should achieve **code reuse** through their [composition](https://en.wikipedia.org/wiki/Object_composition) (by containing instances of other classes that implement the desired functionality) rather than [inheritance](https://en.wikipedia.org/wiki/Inheritance_(computer_science)) from a base or parent class.
 
 
-### KISS Principle
-The "*Keep It Simple, Stupid*" (KISS) principle
+### KISS Principle <sup>[[*]](#KISS_principle)</sup>
+The "*Keep It Simple, Stupid*" (KISS) principle states that most systems work best if they are kept simple. Therefore, **simplicity** should be a key goal in design, and unnecessary complexity should be avoided.
 
-
+![kiss.jpg](../../raw/main/assets/kiss.jpg)
 
 ___
 <br><a id=DRY>1.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
@@ -48,6 +48,7 @@ ___
 <br><a id=Composition_over_inheritance>1.</a> https://en.wikipedia.org/wiki/Composition_over_inheritance
 <br><a id=Fail-fast>1.</a> https://en.wikipedia.org/wiki/Fail-fast
 <br><a id=Gall>1.</a> https://en.wikipedia.org/wiki/John_Gall_(author)#Gall's_law
+<br><a id=KISS_principle>1.</a> https://en.wikipedia.org/wiki/KISS_principle
 
 https://en.wikipedia.org/wiki/Category:Programming_principles
 
