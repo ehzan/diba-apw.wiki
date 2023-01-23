@@ -14,14 +14,10 @@ Another approach to abstractions is the AHA principle, which stands for "*avoid 
 ### Rule of three <sup>[[*]](#Ro3)</sup>
 The "*rule of three*" (three strikes and you refactor) is a principle for deciding when similar pieces of code should be refactored. It states that two instances of similar code do not require refactoring, but when similar code is used three times, it should be extracted into a distinct procedure.
 
-
 ### KISS Principle <sup>[[*]](#KISS_principle)</sup>
 The "*Keep It Simple, Stupid*" (KISS) principle states that most systems work best if they are kept simple. Therefore, **simplicity** should be a key goal in design, and unnecessary complexity should be avoided.
 
 ![kiss.jpg](../raw/main/assets/kiss.jpg)
-
-### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
-The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
 
 ### Gall's law <sup>[[*]](#Gall)</sup>
 "*Gall's law*" is a rule of thumb for [systems design](https://en.wikipedia.org/wiki/Systems_design), from the book "[*Systemantics: How Systems Really Work and Especially How They Fail*](https://en.wikipedia.org/wiki/Systemantics)" by John Gall. It states:
@@ -33,13 +29,13 @@ The "*command-query separation*" (CQS) principle states that every method should
 A *fail-fast* system is one which immediately reports any condition that indicates a failure, rather than attempting to continue a possibly flawed process.
 
 Fail-fast code decreases internal [software entropy](https://en.wikipedia.org/wiki/Software_entropy), and reduces debugging effort, because it makes it easier to pinpoint the cause of a failure, since the system reports the failure as close as possible to the time it occurs.
-
 - A fail-fast **function** checks input parameters in the [precondition](https://en.wikipedia.org/wiki/Precondition), and throws a runtime exception if some abnormal condition is found.
 - A fail-fast **object** initializes the internal state of the object in the constructor, and launches an exception if something is wrong, rather than allowing partially initialized objects that will fail later, due to a wrong *setter*.
 - In **client-server** architectures, fail-fast will check the client request just upon arrival, before processing or redirecting it, and return an error if the request fails.
 - In **software engineering**, the principle of fail-fast is closely associated with [Agile methodologies](https://en.wikipedia.org/wiki/Agile_software_development). In that concept, failing-fast means having a process of starting work on a project, immediately gathering feedback, and then determining whether to continue working on that task or take a different approach.
 
-
+### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
+The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
 
 ### Cohesion Over Coupling Principle <sup>[[*]](#Cohesion)</sup>
 [Cohesion](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) refers to the degree to which the elements inside a module belong together, usually contrasted with [coupling](https://en.wikipedia.org/wiki/Coupling_(computer_programming)), which is the degree of interdependence between software modules. Modules with **high cohesion** and **loose coupling** tend to be preferable in computer programming. Prefer cohesion over coupling!
@@ -50,16 +46,17 @@ Fail-fast code decreases internal [software entropy](https://en.wikipedia.org/wi
 The "*composition over inheritance*" principle in [object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming) is the principle that classes should achieve **code reuse** through their [composition](https://en.wikipedia.org/wiki/Object_composition) (by containing instances of other classes that implement the desired functionality) rather than [inheritance](https://en.wikipedia.org/wiki/Inheritance_(computer_science)) from a base or parent class.
 
 ___
-<br><a id=DRY>dry.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
+<a id=DRY>dry.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
 <br><a id=AHA>aha.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself#AHA
 <br><a id=Ro3>ro3.</a> https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming)
-
+<br><a id=KISS>kiss.</a> https://en.wikipedia.org/wiki/KISS_principle
+<br><a id=Gall>gall.</a> https://en.wikipedia.org/wiki/John_Gall_(author)#Gall's_law
 <br><a id=Cohesion>coc.</a> https://en.wikipedia.org/wiki/Cohesion_(computer_science)
 <br><a id=CQS>cqs.</a> https://en.wikipedia.org/wiki/Command%E2%80%93query_separatio
 <br><a id=COI>coi.</a> https://en.wikipedia.org/wiki/Composition_over_inheritance
 <br><a id=Fail-Fast>ff.</a> https://en.wikipedia.org/wiki/Fail-fast
-<br><a id=Gall>gall.</a> https://en.wikipedia.org/wiki/John_Gall_(author)#Gall's_law
-<br><a id=KISS>kiss.</a> https://en.wikipedia.org/wiki/KISS_principle
+
+
 
 https://en.wikipedia.org/wiki/Category:Programming_principles
 
