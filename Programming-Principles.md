@@ -1,5 +1,25 @@
 To write high-quality, maintainable, and efficient code, programmers must consider a variety of **programming principles** or **programming rules of thumb**. In this page, we will discuss several such principles that can help developers write better programs.
 
+### DRY Principle <sup>[[*]](#DRY)</sup>
+The "*don't repeat yourself*" (DRY) principle emphasizes the importance of avoiding duplications, by replacing them with loop constructions or [abstractions](https://en.wikipedia.org/wiki/Abstraction_(computer_science)) (methods, objects, ...), or using [data normalization](https://en.wikipedia.org/wiki/Data_normalization) to avoid [redundancy](https://en.wikipedia.org/wiki/Data_redundancy).
+Due to the DRY principle, every piece of knowledge must have a single, unambiguous, authoritative representation within a system.
+
+The opposing view to DRY is called **WET** ("*write everything twice*" or "*write every time*"). WET solutions are applied when the DRY approach conflicts with other principles.
+
+![DRY.png](../raw/main/assets/dry.png)
+
+### AHA Principle <sup>[[*]](#AHA)</sup>
+Another approach to abstractions is the (AHA) principle, which stands for "*avoid hasty abstractions*", and is based on the idea that duplication is far cheaper than the wrong abstraction. AHA programming suggests that rather than starting with an abstraction or abstracting after a specific number of duplicates, abstraction should be done when it is needed, i.e., when the duplication itself has become a barrier, and the functionality of the abstraction is known.
+
+
+### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
+The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
+
+### KISS Principle <sup>[[*]](#KISS_principle)</sup>
+The "*Keep It Simple, Stupid*" (KISS) principle states that most systems work best if they are kept simple. Therefore, **simplicity** should be a key goal in design, and unnecessary complexity should be avoided.
+
+![kiss.jpg](../raw/main/assets/kiss.jpg)
+
 ### Gall's law <sup>[[*]](#Gall)</sup>
 "*Gall's law*" is a rule of thumb for [systems design](https://en.wikipedia.org/wiki/Systems_design), from the book "[*Systemantics: How Systems Really Work and Especially How They Fail*](https://en.wikipedia.org/wiki/Systemantics)" by John Gall. It states:
 <br>A complex system that works, is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works, and cannot be patched up to make it work. You have to start over with a working simple system.
@@ -16,19 +36,7 @@ Fail-fast code decreases internal [software entropy](https://en.wikipedia.org/wi
 - In **client-server** architectures, fail-fast will check the client request just upon arrival, before processing or redirecting it, and return an error if the request fails.
 - In **software engineering**, the principle of fail-fast is closely associated with [Agile methodologies](https://en.wikipedia.org/wiki/Agile_software_development). In that concept, failing-fast means having a process of starting work on a project, immediately gathering feedback, and then determining whether to continue working on that task or take a different approach.
 
-### DRY Principle <sup>[[*]](#DRY)</sup>
-The "*don't repeat yourself*" (DRY) principle emphasizes the importance of avoiding duplications, by replacing them with loop constructions or [abstractions](https://en.wikipedia.org/wiki/Abstraction_(computer_science)) (methods, objects, ...), or using [data normalization](https://en.wikipedia.org/wiki/Data_normalization) to avoid [redundancy](https://en.wikipedia.org/wiki/Data_redundancy).
-Due to the DRY principle, every piece of knowledge must have a single, unambiguous, authoritative representation within a system.
 
-The opposing view to DRY is called **WET** ("*write everything twice*" or "*write every time*"). WET solutions are applied when the DRY approach conflicts with other principles.
-
-![DRY.png](../raw/main/assets/dry.png)
-
-### AHA Principle <sup>[[*]](#AHA)</sup>
-Another approach to abstractions is the (AHA) principle, which stands for "*avoid hasty abstractions*", and is based on the idea that duplication is far cheaper than the wrong abstraction. AHA programming suggests that rather than starting with an abstraction or abstracting after a specific number of duplicates, abstraction should be done when it is needed, i.e., when the duplication itself has become a barrier, and the functionality of the abstraction is known.
-
-### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
-The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
 
 ### Cohesion Over Coupling Principle <sup>[[*]](#Cohesion)</sup>
 [Cohesion](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) refers to the degree to which the elements inside a module belong together, usually contrasted with [coupling](https://en.wikipedia.org/wiki/Coupling_(computer_programming)), which is the degree of interdependence between software modules. Modules with **high cohesion** and **loose coupling** tend to be preferable in computer programming. Prefer cohesion over coupling!
@@ -37,12 +45,6 @@ The "*command-query separation*" (CQS) principle states that every method should
 
 ### Composition Over Inheritance Principle <sup>[[*]](#Composition_over_inheritance)</sup>
 The "*composition over inheritance*" principle in [object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming) is the principle that classes should achieve **code reuse** through their [composition](https://en.wikipedia.org/wiki/Object_composition) (by containing instances of other classes that implement the desired functionality) rather than [inheritance](https://en.wikipedia.org/wiki/Inheritance_(computer_science)) from a base or parent class.
-
-
-### KISS Principle <sup>[[*]](#KISS_principle)</sup>
-The "*Keep It Simple, Stupid*" (KISS) principle states that most systems work best if they are kept simple. Therefore, **simplicity** should be a key goal in design, and unnecessary complexity should be avoided.
-
-![kiss.jpg](../raw/main/assets/kiss.jpg)
 
 ___
 <br><a id=DRY>dry.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
