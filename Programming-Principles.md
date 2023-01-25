@@ -6,8 +6,8 @@ Due to the DRY principle, every piece of knowledge must have a single, unambiguo
 
 The opposing view to DRY is called **WET** ("*write everything twice*" or "*write every time*"). WET solutions are applied when the DRY approach conflicts with other principles.
 
-![DRY.png](../raw/main/assets/dry.png)
-
+![DRY.png](../../raw/main/assets/dry.png)
+![DRY.png](https://github.com/ehzan/diba-apw/raw/main/assets/dry.png)
 ### AHA Principle <sup>[[*]](#AHA)</sup>
 Another approach to abstractions is the AHA principle, which stands for "*avoid hasty abstractions*", and is based on the idea that duplication is far cheaper than the wrong abstraction. AHA programming suggests that rather than starting with an abstraction or abstracting after a specific number of duplicates, abstraction should be done when it is needed, i.e., when the duplication itself has become a barrier, and the functionality of the abstraction is known.
 
@@ -17,13 +17,13 @@ The "*rule of three*" (three strikes and you refactor) is a principle for decidi
 ### KISS Principle <sup>[[*]](#KISS_principle)</sup>
 The "*Keep It Simple, Stupid*" (KISS) principle states that most systems work best if they are kept simple. Therefore, **simplicity** should be a key goal in design, and unnecessary complexity should be avoided.
 
-![kiss.jpg](../raw/main/assets/kiss.jpg)
+![kiss.jpg](../../raw/main/assets/kiss.jpg)
 
 ### Gall's law <sup>[[*]](#Gall)</sup>
 "*Gall's law*" is a rule of thumb for [systems design](https://en.wikipedia.org/wiki/Systems_design), from the book "[*Systemantics: How Systems Really Work and Especially How They Fail*](https://en.wikipedia.org/wiki/Systemantics)" by John Gall. It states:
 <br>A complex system that works, is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works, and cannot be patched up to make it work. You have to start over with a working simple system.
 
-![Systematics.jpg](../raw/main/assets/systematics.jpg)
+![Systematics.jpg](../../raw/main/assets/systematics.jpg)
 
 ### Fail-Fast Principle <sup>[[*]](#Fail-fast)</sup>
 A *fail-fast* system is one which immediately reports any condition that indicates a failure, rather than attempting to continue a possibly flawed process.
