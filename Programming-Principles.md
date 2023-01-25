@@ -7,32 +7,32 @@ Due to the DRY principle, every piece of knowledge must have a single, unambiguo
 The opposing view to DRY is called **WET** ("*write everything twice*" or "*write every time*"). WET solutions are applied when the DRY approach conflicts with other principles.
 
 ![DRY.png](../raw/main/assets/dry.png)
-![DRY.png](https://github.com/ehzan/diba-apw/raw/main/assets/dry.png)
+
 ### AHA Principle <sup>[[*]](#AHA)</sup>
 Another approach to abstractions is the AHA principle, which stands for "*avoid hasty abstractions*", and is based on the idea that duplication is far cheaper than the wrong abstraction. AHA programming suggests that rather than starting with an abstraction or abstracting after a specific number of duplicates, abstraction should be done when it is needed, i.e., when the duplication itself has become a barrier, and the functionality of the abstraction is known.
 
 ### Rule of three <sup>[[*]](#Ro3)</sup>
-The "*rule of three*" (three strikes and you refactor) is a principle for deciding when similar pieces of code should be refactored. It states that two instances of similar code do not require refactoring, but when similar code is used three times, it should be extracted into a distinct procedure.
+The "*rule of three*" (three strikes and you refactor) is a principle for deciding when similar pieces of code should be refactored. It states that two instances of similar code do not require refactoring, but when a similar code is used three times, it should be extracted into a distinct procedure.
 
 ### KISS Principle <sup>[[*]](#KISS_principle)</sup>
 The "*Keep It Simple, Stupid*" (KISS) principle states that most systems work best if they are kept simple. Therefore, **simplicity** should be a key goal in design, and unnecessary complexity should be avoided.
 
-![kiss.jpg](../../raw/main/assets/kiss.jpg)
+![kiss.jpg](../raw/main/assets/kiss.jpg)
 
 ### Gall's law <sup>[[*]](#Gall)</sup>
 "*Gall's law*" is a rule of thumb for [systems design](https://en.wikipedia.org/wiki/Systems_design), from the book "[*Systemantics: How Systems Really Work and Especially How They Fail*](https://en.wikipedia.org/wiki/Systemantics)" by John Gall. It states:
 <br>A complex system that works, is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works, and cannot be patched up to make it work. You have to start over with a working simple system.
 
-![Systematics.jpg](../../raw/main/assets/systematics.jpg)
+![Systematics.jpg](../raw/main/assets/systematics.jpg)
 
 ### Fail-Fast Principle <sup>[[*]](#Fail-fast)</sup>
 A *fail-fast* system is one which immediately reports any condition that indicates a failure, rather than attempting to continue a possibly flawed process.
 
-Fail-fast code decreases internal [software entropy](https://en.wikipedia.org/wiki/Software_entropy), and reduces debugging effort, because it makes it easier to pinpoint the cause of a failure, since the system reports the failure as close as possible to the time it occurs.
-- A fail-fast **function** checks input parameters in the [precondition](https://en.wikipedia.org/wiki/Precondition), and throws a runtime exception if some abnormal condition is found.
-- A fail-fast **object** initializes the internal state of the object in the constructor, and launches an exception if something is wrong, rather than allowing partially initialized objects that will fail later, due to a wrong *setter*.
+Fail-fast code decreases internal [software entropy](https://en.wikipedia.org/wiki/Software_entropy) and reduces debugging effort because it makes it easier to pinpoint the cause of a failure since the system reports the failure as close as possible to the time it occurs.
+- A fail-fast **function** checks input parameters in the [precondition](https://en.wikipedia.org/wiki/Precondition) and throws a runtime exception if some abnormal condition is found.
+- A fail-fast **object** initializes the object's internal state in the constructor, and launches an exception if something is wrong, rather than allowing partially initialized objects that will fail later, due to a wrong *setter*.
 - In **client-server** architectures, fail-fast will check the client request just upon arrival, before processing or redirecting it, and return an error if the request fails.
-- In **software engineering**, the principle of fail-fast is closely associated with [Agile methodologies](https://en.wikipedia.org/wiki/Agile_software_development). In that concept, failing-fast means having a process of starting work on a project, immediately gathering feedback, and then determining whether to continue working on that task or take a different approach.
+- In **software engineering**, the principle of fail-fast is closely associated with [Agile methodologies](https://en.wikipedia.org/wiki/Agile_software_development). In that concept, failing fast means having a process of starting work on a project, immediately gathering feedback, and then determining whether to continue working on that task or take a different approach.
 
 ### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
 The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
