@@ -6,7 +6,7 @@ Due to the DRY principle, every piece of knowledge must have a single, unambiguo
 
 The opposing view to DRY is called **WET** ("*write everything twice*" or "*write every time*"). WET solutions are applied when the DRY approach conflicts with other principles.
 
-![DRY.png](../../raw/main/assets/dry.png)
+![DRY.png](../raw/main/assets/dry.png)
 ![DRY.png](https://github.com/ehzan/diba-apw/raw/main/assets/dry.png)
 ### AHA Principle <sup>[[*]](#AHA)</sup>
 Another approach to abstractions is the AHA principle, which stands for "*avoid hasty abstractions*", and is based on the idea that duplication is far cheaper than the wrong abstraction. AHA programming suggests that rather than starting with an abstraction or abstracting after a specific number of duplicates, abstraction should be done when it is needed, i.e., when the duplication itself has become a barrier, and the functionality of the abstraction is known.
