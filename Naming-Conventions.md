@@ -18,14 +18,14 @@ tHreEwORdIDentIFIer | [Alternating caps](https://en.wikipedia.org/wiki/Alternati
 threeWordsIdentifierString | Type last
 strThreeWordsIdentifier | [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 
-![camelCase.png](../../main/assets/camelCase.png)
+![camelCase.png](../main/assets/camelCase.png)
 
 ### Microsoft .NET naming convention <sup>[[2]](#.NET)</sup><sup>[[3]](#C#)</sup>
 *Microsoft .NET* recommends **PascalCase** for most identifiers except private fields, local variables, and parameter names. **camelCase** is recommended for local variables and parameters. Private fields (which are neither const nor static), are given names using **camelCase preceded by an underscore**; e.g. _totalCount.
 
 A special exception to PascalCase is made for two-letter acronyms that begin an identifier; in these cases, both letters are capitalized (e.g. IOStream). This is not the case for longer acronyms (e.g. XmlStream). The names given to interfaces would be PascalCase preceded by the capital letter I, as in IEnumerable.
 
-Microsoft further recommends that no type prefix hints (Hungarian notation) are used. Instead of using Hungarian notation, it is recommended to end the name with the name of the base class; LoginButton instead of btnLogin.
+Microsoft further recommends that no type prefix hints (Hungarian notation) are used. Instead of using Hungarian notation, it is recommended to end the name with the base class's name; LoginButton instead of btnLogin.
 
 ### Python naming convention<sup> [[4]](#Python_and_Ruby)</sup>
 Python recommends **PascalCase** for class names, **MACRO_CASE** for constants, and **snake_case** for other names.
