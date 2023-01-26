@@ -18,7 +18,7 @@ tHreEwORdIDentIFIer | [Alternating caps](https://en.wikipedia.org/wiki/Alternati
 threeWordsIdentifierString | Type last
 strThreeWordsIdentifier | [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 
-![camelCase.png](../main/assets/camelCase.png)
+![camelCase.png](../raw/main/assets/camelCase.png)
 
 ### Microsoft .NET naming convention <sup>[[2]](#.NET)</sup><sup>[[3]](#C#)</sup>
 *Microsoft .NET* recommends **PascalCase** for most identifiers except private fields, local variables, and parameter names. **camelCase** is recommended for local variables and parameters. Private fields (which are neither const nor static), are given names using **camelCase preceded by an underscore**; e.g. _totalCount.
