@@ -34,6 +34,16 @@ Fail-fast code decreases internal [software entropy](https://en.wikipedia.org/wi
 - In **client-server** architectures, fail-fast will check the client request just upon arrival, before processing or redirecting it, and return an error if the request fails.
 - In **software engineering**, the principle of fail-fast is closely associated with [Agile methodologies](https://en.wikipedia.org/wiki/Agile_software_development). In that concept, failing fast means having a process of starting work on a project, immediately gathering feedback, and then determining whether to continue working on that task or take a different approach.
 
+### Ninety-Ninety Rule <sup>[[*]](#90-90)</sup>
+In software engineering, the "*ninety-ninety rule*" is a humorous aphorism that states:
+<br>The first 90 percent of the code accounts for the first 90 percent of the development time. The remaining 10 percent of the code accounts for the other 90 percent of the development time!
+
+![Ali-Parvin.jpg](../raw/main/assets/parvin.jpg)
+
+### Separation of Concerns Principle
+In software engineering, "*separation of concerns*" (SoC) is a design principle for separating a computer program into distinct sections. Each section addresses a separate [concern](https://en.wikipedia.org/wiki/Concern_(computer_science)), a set of information that affects the code of a computer program. A program that embodies the SoC well is called [modular](https://en.wikipedia.org/wiki/Modularity_(programming)). Modularity, and hence the separation of concerns, is achieved by [encapsulating](https://en.wikipedia.org/wiki/Encapsulation_(computer_science)) information inside a section of code that has a well-defined interface. Layered designs in information systems are another embodiment of the Soc (e.g., presentation layer, business logic layer, data access layer, persistence layer)
+
+
 ### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
 The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
 
@@ -43,8 +53,10 @@ ___
 <br><a id=Ro3>ro3.</a> https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming)
 <br><a id=KISS>kiss.</a> https://en.wikipedia.org/wiki/KISS_principle
 <br><a id=Gall>gall.</a> https://en.wikipedia.org/wiki/John_Gall_(author)#Gall's_law
-<br><a id=CQS>cqs.</a> https://en.wikipedia.org/wiki/Command%E2%80%93query_separatio
 <br><a id=Fail-Fast>ff.</a> https://en.wikipedia.org/wiki/Fail-fast
+<br><a id=90-90>90-90.</a> https://en.wikipedia.org/wiki/Ninety%E2%80%93ninety_rule
+
+<br><a id=CQS>cqs.</a> https://en.wikipedia.org/wiki/Command%E2%80%93query_separatio
 
 
 https://en.wikipedia.org/wiki/Category:Programming_principles
