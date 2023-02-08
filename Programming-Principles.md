@@ -57,8 +57,8 @@ The "*principle of least astonishment*" (POLA), aka the "*principle of least sur
 This applies to user interfaces and software design and is based on the belief that people are part of the system. Thus, the design should match the user's experience, expectations, and mental models. If a necessary feature has a high astonishment factor, it may be necessary to redesign the feature.
 
 ## See Also
-[Programming Principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
-[Software Engineering Rules of Thumb](https://vedantsopinions.medium.com/software-engineering-rules-of-thumb-63060ca51b94)
+- [Programming Principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
+- [Software Engineering Rules of Thumb](https://vedantsopinions.medium.com/software-engineering-rules-of-thumb-63060ca51b94)
 ___
 <a id=DRY>dry.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
 <br><a id=AHA>aha.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself#AHA
