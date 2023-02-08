@@ -58,6 +58,7 @@ This applies to user interfaces and software design and is based on the belief t
 
 ## See Also
 [Programming Principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
+[Software Engineering Rules of Thumb](https://vedantsopinions.medium.com/software-engineering-rules-of-thumb-63060ca51b94)
 ___
 <a id=DRY>dry.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
 <br><a id=AHA>aha.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself#AHA
@@ -70,9 +71,3 @@ ___
 <br><a id=CQS>cqs.</a> https://en.wikipedia.org/wiki/Command%E2%80%93query_separatio
 <br><a id=YAGNI>yagni.</a> https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it
 <br><a id=POLA>ploa.</a> https://en.wikipedia.org/wiki/Principle_of_least_astonishment
-
-https://www.makeuseof.com/tag/basic-programming-principles/
-
-https://vedantsopinions.medium.com/software-engineering-rules-of-thumb-63060ca51b94
-
-https://wou.edu/las/cs/csclasses/cs161/Lectures/rulesofthumb.html
