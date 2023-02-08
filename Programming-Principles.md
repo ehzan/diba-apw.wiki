@@ -56,6 +56,23 @@ The "*command-query separation*" (CQS) principle states that every method should
 The "*principle of least astonishment*" (POLA), aka the "*principle of least surprise*", proposes that a component of a system should behave in a way that most users will expect it to behave, and therefore not astonish or surprise users.
 This applies to user interfaces and software design and is based on the belief that people are part of the system. Thus, the design should match the user's experience, expectations, and mental models. If a necessary feature has a high astonishment factor, it may be necessary to redesign the feature.
 
+### Avoid Premature Optimization <sup>[[*]](#APO)</sup>
+Never sacrifice clarity for some perceived efficiency.
+Programs must be written for people to read, and only incidentally for machines to execute.
+In computer science, the Pareto principle can be applied to resource optimization by observing that 80% of the resources are typically used by 20% of the operations. In software engineering, it is often a better approximation that 90% of the execution time of a computer program is spent executing 10% of the code (known as the 90/10 law in this context).
+"More computing sins are committed in the name of efficiency (without necessarily achieving it) than for any other single reason — including blind stupidity." — W.A. Wulf
+Make it correct,
+    make it clear,
+    make it concise,
+    make it fast.
+
+    In that order.
+
+    — [Wes Dyer](https://blogs.msdn.microsoft.com/wesdyer/2007/03/01/immutability-purity-and-referential-transparency/)
+
+
+
+
 ## See Also
 - [Programming Principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
 - [Software Engineering Rules of Thumb](https://vedantsopinions.medium.com/software-engineering-rules-of-thumb-63060ca51b94)
