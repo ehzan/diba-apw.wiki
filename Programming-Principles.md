@@ -49,9 +49,15 @@ In software engineering, "*separation of concerns*" (SoC) is a design principle 
 The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
 
 ### YAGNI Principle <sup>[[*]](#YAGNI)</sup>
-"You aren't gonna need it" (YAGNI) is a principle that states a programmer should not add functionality until deemed necessary. Always implement things when you actually need them, never when you just foresee that you will need them.
-YAGNI is meant to be used in combination with continuous [refactoring](https://en.wikipedia.org/wiki/Code_refactoring), [unit testing](https://en.wikipedia.org/wiki/Unit_testing), and [integration](https://en.wikipedia.org/wiki/Continuous_integration). Otherwise, it could lead to [technical debt](https://en.wikipedia.org/wiki/Technical_debt).
+"*You aren't gonna need it*" (YAGNI) is a principle that states a programmer should not add functionality until deemed necessary. Always implement things when you actually need them, never when you foresee that you will need them.
+<br>YAGNI is meant to be used in combination with continuous [refactoring](https://en.wikipedia.org/wiki/Code_refactoring), [unit testing](https://en.wikipedia.org/wiki/Unit_testing), and [integration](https://en.wikipedia.org/wiki/Continuous_integration). Otherwise, it could lead to [technical debt](https://en.wikipedia.org/wiki/Technical_debt).
 
+### Principle of Least Astonishment <sup>[[*]](#POLA)</sup>
+The "*principle of least astonishment*" (POLA), aka the "*principle of least surprise*", proposes that a component of a system should behave in a way that most users will expect it to behave, and therefore not astonish or surprise users.
+This applies to user interfaces and software design and is based on the belief that people are part of the system. Thus, the design should match the user's experience, expectations, and mental models. If a necessary feature has a high astonishment factor, it may be necessary to redesign the feature.
+
+## See Also
+[Programming Principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
 ___
 <a id=DRY>dry.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
 <br><a id=AHA>aha.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself#AHA
@@ -63,8 +69,7 @@ ___
 <br><a id=SoC>Soc.</a> https://en.wikipedia.org/wiki/Separation_of_concerns
 <br><a id=CQS>cqs.</a> https://en.wikipedia.org/wiki/Command%E2%80%93query_separatio
 <br><a id=YAGNI>yagni.</a> https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it
-
-https://en.wikipedia.org/wiki/Category:Programming_principles
+<br><a id=POLA>ploa.</a> https://en.wikipedia.org/wiki/Principle_of_least_astonishment
 
 https://www.makeuseof.com/tag/basic-programming-principles/
 
