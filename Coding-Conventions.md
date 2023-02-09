@@ -1,7 +1,8 @@
 ### Readability of Code
-In computer programming, **readability** refers to the ease with which a human reader can comprehend the purpose, control flow, and operation of source code. It affects the other aspects of [software quality](./Software-Quality), most importantly **maintainability**. Many factors, having little or nothing to do with compiling and executing the code, contribute to readability.
+In computer programming, **readability** refers to the ease with which a human reader can comprehend the purpose, control flow, and operation of source code. Code readability is essential because programmers spend the majority of their time reading, trying to understand, reusing, and modifying existing source code, rather than writing original source code.<sup>[[1]](#Readability_of_source_code)</sup> It affects other aspects of [software quality](./Software-Quality), most importantly **maintainability**. Many factors, having little or nothing to do with compiling and executing the code, contribute to readability.
 
->**Fact:** Programmers spend the majority of their time reading, trying to understand, reusing, and modifying existing source code, rather than writing new source code.<sup>[[1]](#Readability_of_source_code)</sup>
+>Programs must be written for people to read, and only incidentally for machines to execute.
+<br> —  Harold Abelson
 
 ### Coding Conventions <sup>[[2]](#Coding_conventions)</sup>
 Coding conventions are a set of guidelines that are designed to help improve **code readability** and make software **maintenance** easier. Common coding conventions usually cover the following areas:
