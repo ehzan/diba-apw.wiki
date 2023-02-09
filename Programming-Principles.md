@@ -57,10 +57,10 @@ The "*principle of least astonishment*" (POLA), aka the "*principle of least sur
 This applies to user interfaces and software design and is based on the belief that people are part of the system. Thus, the design should match the user's experience, expectations, and mental models. If a necessary feature has a high astonishment factor, it may be necessary to redesign the feature.
 
 ### Avoid Premature Optimization <sup>[[*]](#APO)</sup>
-Never sacrifice clarity for some perceived efficiency.
-Programs must be written for people to read, and only incidentally for machines to execute.
+[William Wulf](https://en.wikipedia.org/wiki/William_Wulf) once said "More computing sins are committed in the name of efficiency (without necessarily achieving it) than for any other single reason."
+A general rule of thumb (known as the [90/10 law](https://en.wikipedia.org/wiki/Program_optimization#Automated_and_manual_optimization)) states that 90% of the time is spent in 10% of the code, and only 10% of the time in the remaining 90% of the code. Thus, programmers should not sacrifice code clarity for some perceived efficiency, as most of them will likely be in the 90% of code that has little impact on the run-time of the program. The real efficiency gains come from changing the order of complexity of the algorithm.
+
 In computer science, the Pareto principle can be applied to resource optimization by observing that 80% of the resources are typically used by 20% of the operations. In software engineering, it is often a better approximation that 90% of the execution time of a computer program is spent executing 10% of the code (known as the 90/10 law in this context).
-"More computing sins are committed in the name of efficiency (without necessarily achieving it) than for any other single reason — including blind stupidity." — W.A. Wulf
 Make it correct,
     make it clear,
     make it concise,
@@ -88,3 +88,4 @@ ___
 <br><a id=CQS>cqs.</a> https://en.wikipedia.org/wiki/Command%E2%80%93query_separatio
 <br><a id=YAGNI>yagni.</a> https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it
 <br><a id=POLA>ploa.</a> https://en.wikipedia.org/wiki/Principle_of_least_astonishment
+<br><a id=APO>apo.</a> https://en.wikipedia.org/wiki/Program_optimization#When_to_optimize
