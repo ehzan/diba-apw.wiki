@@ -57,21 +57,14 @@ The "*principle of least astonishment*" (POLA), aka the "*principle of least sur
 This applies to user interfaces and software design and is based on the belief that people are part of the system. Thus, the design should match the user's experience, expectations, and mental models. If a necessary feature has a high astonishment factor, it may be necessary to redesign the feature.
 
 ### Avoid Premature Optimization <sup>[[*]](#APO)</sup>
-[William Wulf](https://en.wikipedia.org/wiki/William_Wulf) once said "More computing sins are committed in the name of efficiency (without necessarily achieving it) than for any other single reason."
-A general rule of thumb (known as the [90/10 law](https://en.wikipedia.org/wiki/Program_optimization#Automated_and_manual_optimization)) states that 90% of the time is spent in 10% of the code, and only 10% of the time in the remaining 90% of the code. Thus, programmers should not sacrifice code clarity for some perceived efficiency, as most of them will likely be in the 90% of code that has little impact on the run-time of the program. The real efficiency gains come from changing the order of complexity of the algorithm.
+[William Wulf](https://en.wikipedia.org/wiki/William_Wulf) once said "More computing sins are committed in the name of efficiency (without necessarily achieving it) than for any other single reason." The "*avoid premature optimization*" principle emphasizes that programmers should not let performance considerations affect the design of code. This can result in a design that is not as clean as it could be or code that is incorrect because the code is complicated.
 
-In computer science, the Pareto principle can be applied to resource optimization by observing that 80% of the resources are typically used by 20% of the operations. In software engineering, it is often a better approximation that 90% of the execution time of a computer program is spent executing 10% of the code (known as the 90/10 law in this context).
-Make it correct,
-    make it clear,
-    make it concise,
-    make it fast.
+A general rule of thumb (known as the [90/10 law](https://en.wikipedia.org/wiki/Program_optimization#Automated_and_manual_optimization)) states that 90% of the execution time of a computer program is spent in 10% of the code, and only 10% of the time in the remaining 90% of the code. Thus, programmers should not sacrifice code readability for some perceived efficiency, as most of them will likely be in the 90% of code that has little impact on the run-time of the program. The real efficiency gains come from changing the order of complexity of the algorithm.
 
-    In that order.
-
-    — [Wes Dyer](https://blogs.msdn.microsoft.com/wesdyer/2007/03/01/immutability-purity-and-referential-transparency/)
-
-
-
+A better approach is therefore to design first, code from the design, and then [profile](https://en.wikipedia.org/wiki/Profiling_(computer_programming))/[benchmark](https://en.wikipedia.org/wiki/Benchmark_(computing)) the resulting code to see which parts should be optimized. A simple and elegant design is often easier to optimize at this stage, and profiling may reveal unexpected performance problems that would not have been addressed by premature optimization.
+<!-- https://en.wikipedia.org/wiki/Pareto_principle -->
+> Use the following principle:  Make it correct. Make it clear. Make it concise. Make it fast. In that order.
+<br> — Wes Dyer
 
 ## See Also
 - [Programming Principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
