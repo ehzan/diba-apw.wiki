@@ -60,9 +60,13 @@ This applies to user interfaces and software design and is based on the belief t
 [William Wulf](https://en.wikipedia.org/wiki/William_Wulf) once noted, "More computing sins are committed in the name of efficiency, without necessarily achieving it, than for any other single reason." The principle of "*avoid premature optimization*" emphasizes that programmers should not let performance considerations affect the design of their code. This can lead to a  less elegant design or incorrect code because of needless complexity.
 
 A general rule of thumb (known as the [90/10 law](https://en.wikipedia.org/wiki/Program_optimization#Automated_and_manual_optimization)) states that 90% of a computer program's execution time is spent on only 10% of the code. As a result, programmers should not sacrifice code readability for some perceived efficiency, as most of their code will not significantly impact the program's run-time. Real efficiency gains come from improving the algorithm's complexity order.
-A better approach is to design first, code from the design, and then [profile](https://en.wikipedia.org/wiki/Profiling_(computer_programming))/[benchmark](https://en.wikipedia.org/wiki/Benchmark_(computing)) the resulting code to identify which parts should be optimized.
+A better approach is to design first, code from the design, and then test the resulting code to identify which parts should be optimized.
 Following Wes Dyer's advice,  "Make it correct. Make it clear. Make it concise. Make it fast. In that order."
 <!-- https://en.wikipedia.org/wiki/Pareto_principle -->
+
+### The Principle of Deliberate Naming
+This principle emphasizes that programmers should name the identifiers (variables, functions, classes, objects, etc.) very semantically and follow a consistent naming convention. Names should either be descriptive of the contents or a name that is in common programming practice for the language (such as using i, j, k for loop and array indexes). 
+Commonly, functions should have verb/verb phrase names as each of them should specify one specific task and Variables should have noun or adjective names as variables represent things or attributes of something.
 
 ## See Also
 - [Programming Principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
