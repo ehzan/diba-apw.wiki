@@ -64,8 +64,11 @@ A better approach is to design first, code from the design, and then test the re
 Following Wes Dyer's advice,  "Make it correct. Make it clear. Make it concise. Make it fast. In that order."
 <!-- https://en.wikipedia.org/wiki/Pareto_principle -->
 
-### The Principle of Deliberate Naming
-This principle emphasizes naming identifiers (variables, functions, classes, objects, etc.) very semantically and following a consistent naming convention. Names should either be descriptive of the contents or a name that is common programming practice for the language (such as using i, j, k for loop and array indexes). Commonly, functions should have verb/verb phrase names as each of them should specify one specific task. Variables should have noun or adjective names as variables represent things or attributes of something.
+### Change One Thing at a Time Principle <sup>[[*]](#vedant)</sup>
+This principle suggests that programmers should only implement one change at a time to easily comprehend the relationship between the change and its effect on the code. This approach can help to simplify the debugging process and make it easier to determine the root cause of any problems. A good practice is to conduct tests after each alteration to validate the change's impact.
+
+### The Principle of Deliberate Naming <sup>[[*]](#vedant)</sup>
+This principle emphasizes naming identifiers (variables, functions, classes, objects, etc.) very semantically and following a consistent [naming convention](./naming-conventions). Names should either be descriptive of the contents or a name that is common programming practice for the language (such as using i, j, k for loop and array indexes). Commonly, functions should have verb/verb phrase names as each of them should specify one specific task. Variables should have noun or adjective names as variables represent things or attributes of something.
 
 ## See Also
 - [Programming Principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
@@ -84,3 +87,4 @@ ___
 <br><a id=YAGNI>yagni.</a> https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it
 <br><a id=POLA>ploa.</a> https://en.wikipedia.org/wiki/Principle_of_least_astonishment
 <br><a id=APO>apo.</a> https://en.wikipedia.org/wiki/Program_optimization#When_to_optimize
+<br><a id=vedant>vedant.</a> https://vedantsopinions.medium.com/software-engineering-rules-of-thumb-63060ca51b94
