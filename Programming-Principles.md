@@ -57,10 +57,9 @@ The "*principle of least astonishment*" (POLA), aka the "*principle of least sur
 This applies to user interfaces and software design and is based on the belief that people are part of the system. Thus, the design should match the user's experience, expectations, and mental models. If a necessary feature has a high astonishment factor, it may be necessary to redesign the feature.
 
 ### Principle of Avoid Premature Optimization <sup>[[*]](#APO)</sup>
-[William Wulf](https://en.wikipedia.org/wiki/William_Wulf) once said, "More computing sins are committed in the name of efficiency, without necessarily achieving it, than for any other single reason." The principle of "*avoid premature optimization*" emphasizes that programmers should not allow performance considerations to affect the design of their code. This can lead to a  less elegant design or incorrect code because of needless complexity.
+[William Wulf](https://en.wikipedia.org/wiki/William_Wulf) once noted, "More computing sins are committed in the name of efficiency, without necessarily achieving it, than for any other single reason." The principle of "*avoid premature optimization*" emphasizes that programmers should not let performance considerations affect the design of their code. This can lead to a  less elegant design or incorrect code because of needless complexity.
 
-A general rule of thumb (known as the [90/10 law](https://en.wikipedia.org/wiki/Program_optimization#Automated_and_manual_optimization)) states that 90% of a computer program's execution time is consumed by only 10% of the code. As a result, programmers should not sacrifice code readability for some perceived efficiency, as most of their code will fall into 90% of code that will not significantly impact the program's run-time. Real efficiency gains come from improving the algorithm's complexity order.
-
+A general rule of thumb (known as the [90/10 law](https://en.wikipedia.org/wiki/Program_optimization#Automated_and_manual_optimization)) states that 90% of a computer program's execution time is spent on only 10% of the code. As a result, programmers should not sacrifice code readability for some perceived efficiency, as most of their code will not significantly impact the program's run-time. Real efficiency gains come from improving the algorithm's complexity order.
 A better approach is to design first, code from the design, and then [profile](https://en.wikipedia.org/wiki/Profiling_(computer_programming))/[benchmark](https://en.wikipedia.org/wiki/Benchmark_(computing)) the resulting code to identify which parts should be optimized.
 Following Wes Dyer's advice,  "Make it correct. Make it clear. Make it concise. Make it fast. In that order."
 <!-- https://en.wikipedia.org/wiki/Pareto_principle -->
@@ -68,6 +67,7 @@ Following Wes Dyer's advice,  "Make it correct. Make it clear. Make it concise. 
 ## See Also
 - [Programming Principles](https://en.wikipedia.org/wiki/Category:Programming_principles)
 - [Software Engineering Rules of Thumb](https://vedantsopinions.medium.com/software-engineering-rules-of-thumb-63060ca51b94)
+- [Principles for Good Coding](https://tilburgsciencehub.com/building-blocks/develop-your-research-skills/tips/principles-good-coding/)
 ___
 <a id=DRY>dry.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself
 <br><a id=AHA>aha.</a> https://en.wikipedia.org/wiki/Don%27t_repeat_yourself#AHA
