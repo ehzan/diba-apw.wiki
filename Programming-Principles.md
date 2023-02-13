@@ -19,6 +19,14 @@ The "*Keep It Simple, Stupid*" (KISS) principle states that most systems work be
 
 ![kiss.jpg](../raw/main/assets/kiss.jpg)
 
+### YAGNI Principle <sup>[[*]](#YAGNI)</sup>
+"*You aren't gonna need it*" (YAGNI) is a principle that states a programmer should not add functionality until deemed necessary. Always implement things when you actually need them, never when you foresee that you will need them.
+<br>YAGNI is meant to be used in combination with continuous [refactoring](https://en.wikipedia.org/wiki/Code_refactoring), [unit testing](https://en.wikipedia.org/wiki/Unit_testing), and [integration](https://en.wikipedia.org/wiki/Continuous_integration). Otherwise, it could lead to [technical debt](https://en.wikipedia.org/wiki/Technical_debt).
+
+### Principle of Least Astonishment <sup>[[*]](#POLA)</sup>
+The "*principle of least astonishment*" (POLA), aka the "*principle of least surprise*", proposes that a component of a system should behave in a way that most users will expect it to behave, and therefore not astonish or surprise users.
+This applies to user interfaces and software design and is based on the belief that people are part of the system. Thus, the design should match the user's experience, expectations, and mental models. If a necessary feature has a high astonishment factor, it may be necessary to redesign the feature.
+
 ### Gall's law <sup>[[*]](#Gall)</sup>
 "*Gall's law*" is a rule of thumb for [systems design](https://en.wikipedia.org/wiki/Systems_design), from the book "[*Systemantics: How Systems Really Work and Especially How They Fail*](https://en.wikipedia.org/wiki/Systemantics)" by John Gall. It states:
 <br>A complex system that works, is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works, and cannot be patched up to make it work. You have to start over with a working simple system.
@@ -47,14 +55,6 @@ In software engineering, "*separation of concerns*" (SoC) is a design principle 
 
 ### Command-Query Separation Principle <sup>[[*]](#CQS)</sup>
 The "*command-query separation*" (CQS) principle states that every method should either be a **command** that performs an action, or a **query** that returns data to the caller, but not both. In other words, asking a question should not change the answer. More formally, methods should return a value only if they are [referentially transparent](https://en.wikipedia.org/wiki/Referential_transparency) and hence possess no [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)).
-
-### YAGNI Principle <sup>[[*]](#YAGNI)</sup>
-"*You aren't gonna need it*" (YAGNI) is a principle that states a programmer should not add functionality until deemed necessary. Always implement things when you actually need them, never when you foresee that you will need them.
-<br>YAGNI is meant to be used in combination with continuous [refactoring](https://en.wikipedia.org/wiki/Code_refactoring), [unit testing](https://en.wikipedia.org/wiki/Unit_testing), and [integration](https://en.wikipedia.org/wiki/Continuous_integration). Otherwise, it could lead to [technical debt](https://en.wikipedia.org/wiki/Technical_debt).
-
-### Principle of Least Astonishment <sup>[[*]](#POLA)</sup>
-The "*principle of least astonishment*" (POLA), aka the "*principle of least surprise*", proposes that a component of a system should behave in a way that most users will expect it to behave, and therefore not astonish or surprise users.
-This applies to user interfaces and software design and is based on the belief that people are part of the system. Thus, the design should match the user's experience, expectations, and mental models. If a necessary feature has a high astonishment factor, it may be necessary to redesign the feature.
 
 ### Principle of Avoid Premature Optimization <sup>[[*]](#APO)</sup>
 [William Wulf](https://en.wikipedia.org/wiki/William_Wulf) once noted, "More computing sins are committed in the name of efficiency, without necessarily achieving it, than for any other single reason." The principle of "*avoid premature optimization*" recommends that programmers should not let performance considerations affect the design of their code. This can lead to a  less elegant design or incorrect code because of needless complexity.
